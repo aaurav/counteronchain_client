@@ -1,4 +1,3 @@
-
 "use client";
 
 import dynamic from "next/dynamic";
@@ -17,6 +16,8 @@ import {
 	getProgramId,
 	getWalletBalance,
 } from "@/lib/counterClient";
+
+import { Footer } from "@/components/Footer";
 
 const WalletMultiButton = dynamic(
 	async () =>
@@ -146,8 +147,8 @@ export default function Home() {
 	};
 
 	return (
-		<div className="min-h-screen border-t border-gray-300">
-			<div className="mx-auto flex min-h-screen max-w-5xl justify-center border-x border-gray-300">
+		<div className="flex min-h-screen flex-col border-t border-gray-300">
+			<div className="mx-auto flex w-full max-w-5xl flex-1 justify-center border-x border-gray-300">
 				<div className="w-full p-6 text-center text-gray-900">
 					<div className="mt-5 text-3xl font-bold text-[#4c1d95]">
 						COUNTER ON CHAIN (SOLANA)
@@ -251,8 +252,8 @@ export default function Home() {
 					)}
 				</div>
 			</div>
+
+			<Footer />
 		</div>
 	);
 }
-
-
